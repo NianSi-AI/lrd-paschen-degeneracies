@@ -10,6 +10,8 @@ authors:
     orcid: "https://orcid.org/0009-0005-9117-0842"
 url: "https://github.com/NianSi-AI/lrd-paschen-degeneracies"
 repository-code: "https://github.com/NianSi-AI/lrd-paschen-degeneracies"
+doi: 10.5281/zenodo.24860025
+version: "1.0.0"
 license: CC-BY-4.0
 date-released: "2026-12-05"
 keywords:

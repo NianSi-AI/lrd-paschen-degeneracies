@@ -1,6 +1,8 @@
 # Balmer Degeneracies and Paschen Diagnostics in Little Red Dots
 
-Reproduction package for *Balmer Degeneracies and Paschen Diagnostics in Little Red Dots* (Haoyu Wang, 2026; repository [`NianSi-AI/lrd-paschen-degeneracies`](https://github.com/NianSi-AI/lrd-paschen-degeneracies)).
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24860025.svg)](https://doi.org/10.5281/zenodo.24860025)
+
+Reproduction package for *Balmer Degeneracies and Paschen Diagnostics in Little Red Dots* (Haoyu Wang, 2026; repository [`NianSi-AI/lrd-paschen-degeneracies`](https://github.com/NianSi-AI/lrd-paschen-degeneracies); Zenodo DOI [`10.5281/zenodo.24860025`](https://doi.org/10.5281/zenodo.24860025)).
 
 This repository provides the 3D radiative-transfer solvers, vector Stokes cavity Monte Carlo codes, competing-rate 1D Milne--Schwarzschild $E_3$ multilevel hydrogen slab solvers, pure-hydrogen ($\mathrm{H\,I} + \mathrm{H}^-$) quantum continuous-opacity tables, native-pixel JWST/NIRSpec forward observation operators, conditional Paschen forecast ensembles, figure scripts, and manuscript source.
 
