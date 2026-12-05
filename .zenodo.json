@@ -1,0 +1,41 @@
+{
+  "title": "Reproduction package for \"Balmer Degeneracies and Paschen Diagnostics in Little Red Dots\"",
+  "upload_type": "software",
+  "publication_date": "2026-12-05",
+  "creators": [
+    {
+      "name": "Wang, Haoyu",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0005-9117-0842"
+    }
+  ],
+  "description": "<p>Reproduction scripts, 3D radiative-transfer solvers, vector Stokes cavity Monte Carlo codes, competing-rate 1D Milne&ndash;Schwarzschild E<sub>3</sub> multilevel hydrogen slab solvers, pure-hydrogen quantum continuous-opacity tables, native-pixel JWST/NIRSpec forward observation operators, conditional Paschen forecast ensembles, and manuscript source for &ldquo;Balmer Degeneracies and Paschen Diagnostics in Little Red Dots&rdquo; (Haoyu Wang, 2026). Run <code>python reproduce.py --pdf</code> in a fresh checkout to verify all SHA-256 checksums, reconstruct all 1,216 numerical LaTeX macros, regenerate all four publication vector figures, and compile the 24-page manuscript PDF.</p>",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Active galactic nuclei",
+    "High-redshift galaxies",
+    "Supermassive black holes",
+    "Radiative transfer",
+    "Line profiles",
+    "JWST",
+    "Little red dots"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/NianSi-AI/lrd-paschen-degeneracies",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.24182569",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24426322",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}

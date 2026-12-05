@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software or reproduction package, please cite both the paper and the Zenodo archive."
+title: 'Reproduction package for "Balmer Degeneracies and Paschen Diagnostics in Little Red Dots"'
+type: software
+authors:
+  - family-names: Wang
+    given-names: Haoyu
+    email: pkuwanghaoyu@pku.edu.cn
+    affiliation: Independent Researcher
+    orcid: "https://orcid.org/0009-0005-9117-0842"
+url: "https://github.com/NianSi-AI/lrd-paschen-degeneracies"
+repository-code: "https://github.com/NianSi-AI/lrd-paschen-degeneracies"
+license: CC-BY-4.0
+date-released: "2026-12-05"
+keywords:
+  - active galactic nuclei
+  - high-redshift galaxies
+  - supermassive black holes
+  - radiative transfer
+  - line profiles
+  - JWST

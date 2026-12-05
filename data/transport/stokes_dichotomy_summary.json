@@ -1,0 +1,25 @@
+{
+  "polar_biconical_mirror_30deg_tau0.4_eclipsed_torus": {
+    "i=35deg": {
+      "escaped_flux_fraction_4pi_dLdOmega": 0.05525440398212143,
+      "P_lin_single_scatter_pct": 16.440596808288436
+    },
+    "i=45deg": {
+      "escaped_flux_fraction_4pi_dLdOmega": 0.05053243028419589,
+      "P_lin_single_scatter_pct": 27.32132097704954
+    },
+    "i=60deg": {
+      "escaped_flux_fraction_4pi_dLdOmega": 0.043629366546471454,
+      "P_lin_single_scatter_pct": 47.466174396814125
+    },
+    "i=75deg": {
+      "escaped_flux_fraction_4pi_dLdOmega": 0.038575973162570804,
+      "P_lin_single_scatter_pct": 66.78401731695206
+    },
+    "i=90deg": {
+      "escaped_flux_fraction_4pi_dLdOmega": 0.0367263028087469,
+      "P_lin_single_scatter_pct": 75.18386779820821
+    }
+  },
+  "integrating_baffled_cavity_fwhm_at_1e4K_Nmean35_kms": 7670.150389333459
+}

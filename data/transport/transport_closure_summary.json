@@ -1,0 +1,338 @@
+{
+  "G3": {
+    "G3_1_odd_slab_taylor_and_unnormalized_G": {
+      "T=0.5": {
+        "p0": 0.6065306597126334,
+        "p1": 0.2567766864112939,
+        "p2": 0.09195194074101146,
+        "G_q0_exact_series": 0.04560907587464133,
+        "min_G_unnormalized_on_0_1": 0.04560907587464133
+      },
+      "T=2.0": {
+        "p0": 0.1353352832366127,
+        "p1": 0.16054655429345466,
+        "p2": 0.15428017407050815,
+        "G_q0_exact_series": 0.01598390601575108,
+        "min_G_unnormalized_on_0_1": 0.01598390601575108
+      },
+      "T=6.0": {
+        "p0": 0.0024787521766663585,
+        "p1": 0.005272505696173938,
+        "p2": 0.00880815267728645,
+        "G_q0_exact_series": 1.5867138926280177e-05,
+        "min_G_unnormalized_on_0_1": 1.5867138926280177e-05
+      }
+    },
+    "G3_1_locked_tiering": {
+      "Theorem_I4a_Analytical": "Exact thin-sphere limits R2_iso(0+) = 1/2 + pi^2/8 and R2_dip(0+) = 3/8 + 9*pi^2/64, plus odd-slab Hilbert resolvent representation.",
+      "Proposition_I4b_Numerical": "Validated deterministic quadrature over T in [0.005, 80]: R2_dip(T) crosses below 3/2 at T >= 4.6 with minimum 1.3947 +- 0.0002 near T ~ 34 (no uncertified global inf claim)."
+    },
+    "G3_2_feasibility_vector_O_sweep": [
+      {
+        "family": "Mechanism_A_BaffledCavity",
+        "control_param": "tau_b=0.0",
+        "R2_directional_0deg": 28.863787171948633,
+        "R2_directional_60deg": 0.03747997383942994,
+        "P_lin_60deg_pct": 6.066651858176495,
+        "FWHM_thermal_Te1e4_kms": 7689.52621891502,
+        "f_esc_directional_60deg": 0.7012650547894663,
+        "f_N1_single_scatter": 0.02307377339257477
+      },
+      {
+        "family": "Mechanism_A_BaffledCavity",
+        "control_param": "tau_b=1.5",
+        "R2_directional_0deg": 3.3910954867422465,
+        "R2_directional_60deg": 0.006662423376804749,
+        "P_lin_60deg_pct": 0.6426795761667837,
+        "FWHM_thermal_Te1e4_kms": 7689.52621891502,
+        "f_esc_directional_60deg": 1.818162619329952,
+        "f_N1_single_scatter": 0.017260227983828466
+      },
+      {
+        "family": "Mechanism_A_BaffledCavity",
+        "control_param": "tau_b=2.6",
+        "R2_directional_0deg": 1.876016471842955,
+        "R2_directional_60deg": 0.006458330675668214,
+        "P_lin_60deg_pct": 1.8383154939596913,
+        "FWHM_thermal_Te1e4_kms": 7689.52621891502,
+        "f_esc_directional_60deg": 0.8295330647267001,
+        "f_N1_single_scatter": 0.01917550516439879
+      },
+      {
+        "family": "Mechanism_A_BaffledCavity",
+        "control_param": "tau_b=4.0",
+        "R2_directional_0deg": 0.7222634022880403,
+        "R2_directional_60deg": 0.006495958798687938,
+        "P_lin_60deg_pct": 2.81946838396065,
+        "FWHM_thermal_Te1e4_kms": 7689.52621891502,
+        "f_esc_directional_60deg": 1.255131042877006,
+        "f_N1_single_scatter": 0.015896894506293384
+      },
+      {
+        "family": "Mechanism_A_BaffledCavity",
+        "control_param": "tau_b=8.0",
+        "R2_directional_0deg": 0.020056052569291268,
+        "R2_directional_60deg": 0.006405496398119723,
+        "P_lin_60deg_pct": 4.3361951556535105,
+        "FWHM_thermal_Te1e4_kms": 7689.52621891502,
+        "f_esc_directional_60deg": 0.8891584679616219,
+        "f_N1_single_scatter": 0.018293164732692477
+      },
+      {
+        "family": "Mechanism_B_PolarMirror_tau0p4",
+        "control_param": "i=35deg",
+        "R2_directional_0deg": null,
+        "R2_directional_60deg": 0.0,
+        "P_lin_obs_pct": 16.440596808288436,
+        "FWHM_thermal_Te1e4_kms": 1296.0693798,
+        "f_esc_4pi_dLdOmega": 0.05525440398212143,
+        "f_N1_single_scatter": 0.85
+      },
+      {
+        "family": "Mechanism_B_PolarMirror_tau0p4",
+        "control_param": "i=45deg",
+        "R2_directional_0deg": null,
+        "R2_directional_60deg": 0.0,
+        "P_lin_obs_pct": 27.32132097704954,
+        "FWHM_thermal_Te1e4_kms": 1296.0693798,
+        "f_esc_4pi_dLdOmega": 0.05053243028419589,
+        "f_N1_single_scatter": 0.85
+      },
+      {
+        "family": "Mechanism_B_PolarMirror_tau0p4",
+        "control_param": "i=60deg",
+        "R2_directional_0deg": null,
+        "R2_directional_60deg": 0.0,
+        "P_lin_obs_pct": 47.466174396814125,
+        "FWHM_thermal_Te1e4_kms": 1296.0693798,
+        "f_esc_4pi_dLdOmega": 0.043629366546471454,
+        "f_N1_single_scatter": 0.85
+      },
+      {
+        "family": "Mechanism_B_PolarMirror_tau0p4",
+        "control_param": "i=75deg",
+        "R2_directional_0deg": null,
+        "R2_directional_60deg": 0.0,
+        "P_lin_obs_pct": 66.78401731695206,
+        "FWHM_thermal_Te1e4_kms": 1296.0693798,
+        "f_esc_4pi_dLdOmega": 0.038575973162570804,
+        "f_N1_single_scatter": 0.85
+      },
+      {
+        "family": "Mechanism_B_PolarMirror_tau0p4",
+        "control_param": "i=90deg",
+        "R2_directional_0deg": null,
+        "R2_directional_60deg": 0.0,
+        "P_lin_obs_pct": 75.18386779820821,
+        "FWHM_thermal_Te1e4_kms": 1296.0693798,
+        "f_esc_4pi_dLdOmega": 0.0367263028087469,
+        "f_N1_single_scatter": 0.85
+      }
+    ]
+  },
+  "G4": {
+    "G4_1_spatial_Nz_convergence_12_24_48_96": {
+      "Uniform_Cospatial": {
+        "Nz=12": {
+          "R_beta_alpha": 1.2108753479617396,
+          "R_Paa_alpha": 1.0387963594754843,
+          "D_wing_over_core": 0.24937449573897383,
+          "strict_order": false,
+          "surface_min_dz_tau": 0.012832707939284427
+        },
+        "Nz=24": {
+          "R_beta_alpha": 1.2107212055505632,
+          "R_Paa_alpha": 1.0388072012209812,
+          "D_wing_over_core": 0.2496481922141967,
+          "strict_order": false,
+          "surface_min_dz_tau": 0.0032116151420947814
+        },
+        "Nz=48": {
+          "R_beta_alpha": 1.2106806944957573,
+          "R_Paa_alpha": 1.0388102522204676,
+          "D_wing_over_core": 0.249721109951708,
+          "strict_order": false,
+          "surface_min_dz_tau": 0.0008031187854514732
+        },
+        "Nz=96": {
+          "R_beta_alpha": 1.2106705201358559,
+          "R_Paa_alpha": 1.0388110455999873,
+          "D_wing_over_core": 0.24974004661268723,
+          "strict_order": false,
+          "surface_min_dz_tau": 0.00020079313565729562
+        }
+      },
+      "SelfConsistent_Jrad_Weighted": {
+        "Nz=12": {
+          "R_beta_alpha": 1.1968616950201196,
+          "R_Paa_alpha": 1.0429521371569852,
+          "D_wing_over_core": 0.2731438807414466,
+          "strict_order": false,
+          "surface_min_dz_tau": 0.012832707939284427
+        },
+        "Nz=24": {
+          "R_beta_alpha": 1.196511988368145,
+          "R_Paa_alpha": 1.0430816742796658,
+          "D_wing_over_core": 0.27388371155373,
+          "strict_order": false,
+          "surface_min_dz_tau": 0.0032116151420947814
+        },
+        "Nz=48": {
+          "R_beta_alpha": 1.1964177793415784,
+          "R_Paa_alpha": 1.04312541478181,
+          "D_wing_over_core": 0.27409944532428615,
+          "strict_order": false,
+          "surface_min_dz_tau": 0.0008031187854514732
+        },
+        "Nz=96": {
+          "R_beta_alpha": 1.1963924766202492,
+          "R_Paa_alpha": 1.0431409513818328,
+          "D_wing_over_core": 0.27416515138748493,
+          "strict_order": false,
+          "surface_min_dz_tau": 0.00020079313565729562
+        }
+      },
+      "Outer_Skin_z2": {
+        "Nz=12": {
+          "R_beta_alpha": 1.2058389362964759,
+          "R_Paa_alpha": 1.0041581312311147,
+          "D_wing_over_core": 0.24815475532005768,
+          "strict_order": false,
+          "surface_min_dz_tau": 0.012832707939284427
+        },
+        "Nz=24": {
+          "R_beta_alpha": 1.2057458968565866,
+          "R_Paa_alpha": 1.0039469231443023,
+          "D_wing_over_core": 0.24824499602630415,
+          "strict_order": false,
+          "surface_min_dz_tau": 0.0032116151420947814
+        },
+        "Nz=48": {
+          "R_beta_alpha": 1.2057162673770605,
+          "R_Paa_alpha": 1.003892279022994,
+          "D_wing_over_core": 0.2482718874185369,
+          "strict_order": false,
+          "surface_min_dz_tau": 0.0008031187854514732
+        },
+        "Nz=96": {
+          "R_beta_alpha": 1.2057084565411478,
+          "R_Paa_alpha": 1.0038787946108538,
+          "D_wing_over_core": 0.24827898296283768,
+          "strict_order": false,
+          "surface_min_dz_tau": 0.00020079313565729562
+        }
+      },
+      "Detached_Outer_Skin_z_gt_0p92H": {
+        "Nz=12": {
+          "R_beta_alpha": 1.1565223227261539,
+          "R_Paa_alpha": 0.9680085980912411,
+          "D_wing_over_core": 0.3117712325453251,
+          "strict_order": true,
+          "surface_min_dz_tau": 0.012832707939284427
+        },
+        "Nz=24": {
+          "R_beta_alpha": 1.156703310259593,
+          "R_Paa_alpha": 0.9680401647461563,
+          "D_wing_over_core": 0.31114048567257324,
+          "strict_order": true,
+          "surface_min_dz_tau": 0.0032116151420947814
+        },
+        "Nz=48": {
+          "R_beta_alpha": 1.1566925903572458,
+          "R_Paa_alpha": 0.9680380554079598,
+          "D_wing_over_core": 0.3111224204115658,
+          "strict_order": true,
+          "surface_min_dz_tau": 0.0008031187854514732
+        },
+        "Nz=96": {
+          "R_beta_alpha": 1.1566847448713364,
+          "R_Paa_alpha": 0.9680378599514415,
+          "D_wing_over_core": 0.31112937875138347,
+          "strict_order": true,
+          "surface_min_dz_tau": 0.00020079313565729562
+        }
+      }
+    },
+    "G4_1_leibniz_L2_non_orthogonality": {
+      "norm_term1": 0.04766482842969513,
+      "norm_term2": 0.03485313844320375,
+      "norm_sum": 0.024128848488502934,
+      "inner_product_t1_t2": -0.0014522378995961353,
+      "cosine_similarity_t1_t2": -0.8741739106482107
+    },
+    "G4_2_l_sublevel_branching_and_5_conditions": {
+      "B_4p_pure_radiative_CaseB": 0.11973049257944095,
+      "B_4d_pure_radiative": 0.25439230713614347,
+      "B_4s_pure_radiative": 0.41581690460004533,
+      "B_statistical_l_mixed_high_density": 0.5162795240530184,
+      "threshold_7_over_20_invariance": "For ANY positive cascade flux N_c > 0, equal 1:1 photon stoichiometry in 4->3->2 keeps the threshold L_{Paa,0}/L_{Ha,0} < 7/20 invariant under the 5 explicit two-component conditions, while B_{4l->3} scales N_c and hence the narrowing amplitude."
+    }
+  },
+  "M1": {
+    "M1_1_cooling_thermostat": {
+      "median_sigma_logT_per_1dex_heating_dex": 0.10055756410315936,
+      "three_param_equivalence_max_diff": 2.2231972423014668e-06,
+      "d2_cone_vs_sigma_logT_prior_width": {
+        "sigma_logT_max=0.10dex": 251.27066966257428,
+        "sigma_logT_max=0.15dex": 253.38025597679382,
+        "sigma_logT_max=0.20dex": 252.03871633727815,
+        "sigma_logT_max=0.30dex": 250.96915322672913,
+        "sigma_logT_max=0.50dex": 250.5995303607163,
+        "sigma_logT_max=2.00dex": 242.46400844762545
+      }
+    },
+    "M1_2_selection_collider_sensitivity": {
+      "parent_unselected_sigma_w_dex": 0.17417039907296106,
+      "S2_flux_EW_cont_selected_sigma_w_dex": 0.1692976717791585,
+      "S1_high_completeness_selected_sigma_w_dex": 0.14949773234275915,
+      "conclusion_collider_bias": "Selection cuts (S1/S2) change conditional sigma_w|h from 0.173 dex by < 0.015 dex (to ~0.161 dex) \u2014 realistic flux/EW/continuum selection CANNOT compress an untuned 0.12 dex tau_es cocoon down to <= 0.05 dex!",
+      "frozen_redshift_split_counts": {
+        "train_z_le_5p5": 27,
+        "external_holdout_z_gt_5p5": 13
+      }
+    }
+  },
+  "M3_M4_GLOBAL": {
+    "M3_conditional_posterior_predictive_checks": {
+      "standard_1000kms_split_SV": {
+        "median_delta_log_predictive_score": 3.568093425321471,
+        "power_delta_log_score_gt_2": 0.745
+      },
+      "guard_band_900_1500kms_excluded_SV": {
+        "median_delta_log_predictive_score": 0.7981782213715567,
+        "power_delta_log_score_gt_2": 0.15
+      },
+      "null_achromatic_false_positive": {
+        "median_delta_log_predictive_score": -0.30269827917241265,
+        "power_delta_log_score_gt_2": 0.0
+      }
+    },
+    "M4_posterior_predictive_KL_and_censoring": {
+      "SNR_Paa=10": {
+        "D_KL_S_detected_vs_V_nats": 4.8540674573940805,
+        "Bhattacharyya_overlap_S_vs_V": 0.3379082885269144,
+        "D_KL_SV_vs_V_nats": 0.5437834726479127,
+        "Bhattacharyya_overlap_SV_vs_V": 0.855349476682435,
+        "N_sources_for_expected_logBF_gt_5_SV_vs_V": 10
+      },
+      "SNR_Paa=15": {
+        "D_KL_S_detected_vs_V_nats": 6.757275496003543,
+        "Bhattacharyya_overlap_S_vs_V": 0.23447756275406298,
+        "D_KL_SV_vs_V_nats": 0.7718322993426956,
+        "Bhattacharyya_overlap_SV_vs_V": 0.79035826028135,
+        "N_sources_for_expected_logBF_gt_5_SV_vs_V": 7
+      },
+      "SNR_Paa=25": {
+        "D_KL_S_detected_vs_V_nats": 8.453960299574959,
+        "Bhattacharyya_overlap_S_vs_V": 0.1733177201098984,
+        "D_KL_SV_vs_V_nats": 0.9859278935956375,
+        "Bhattacharyya_overlap_SV_vs_V": 0.7279209887484023,
+        "N_sources_for_expected_logBF_gt_5_SV_vs_V": 6
+      }
+    },
+    "GLOBAL_1_joint_FWER_calibration": {
+      "per_endpoint_alpha_M1_and_M3": 0.025,
+      "joint_FWER_empirical_estimate": 0.0455
+    }
+  }
+}
